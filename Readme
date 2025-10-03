@@ -1,0 +1,50 @@
+npm init - for creating node package(created package.json)
+
+npm install express - installing package for using express in our app
+
+
+//Express
+
+// importing express module from express package
+// express should be in string apo tha express module variable la vanthu store agum
+// express vechu oru app create panna porom
+const express = require ("express")
+
+// intha app kulla express module ahh oru function ahh call pannaara
+// express function kudukkara objcet tha  app variable kulla vangarom
+
+// create an instance of express
+// app kulla erukkara express odaa oru instance
+const app=express()
+
+//define a route 
+
+// route eruntha than api service ahh url muliyama vanga mudium
+// app la get nu oru method eruku ithu get route ahh create pannum -->ithu get methoda create pannum
+
+// get(1.parameter vanthu URI2.call back function)
+// callback function -->ithu kulla route enna pannanum kagara logic eluthanu
+// callback function la 2 parameter kedaikkum req and response
+// req varumbothu res anupanum -->athukum send()method use pannikalam
+
+app.get('/',(req,res)=>{
+    res.send("Hello World!")
+})
+
+
+// we want to start the server program
+// namma server start pannaraku nammaku oru port thevai
+
+// start the server
+// intha port la tha namma application run aga poguthu
+const port = 9000;
+
+// intha app la which means express la listen nu oru function eruku
+// Server start aerucha illaiyanu call back fuunction muliyama therunjukka mudiumm
+app.listen(port,()=>{
+    console.log(`server listing to Port ${port}`)
+})
+
+// server start ana udaneyy console varum athu so server start aeruka illaiyanu therunjukka mudium
+
+// npm install mongoose
